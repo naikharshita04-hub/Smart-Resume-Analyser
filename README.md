@@ -166,6 +166,11 @@ Smart-Resume-Analyser/
 
 ```
 
+Screenshots :
+Project screenshots and output screens are available in:
+
+`Screenshots/Smart_Resume_Analyser_Screenshots.pdf`
+
 Installation
 
 
